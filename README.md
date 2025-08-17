@@ -1,1 +1,2 @@
-# Ci-CD-TRAINING--Peet
+git init# Ci-CD-TRAINING--Peet
+# cicd-training
